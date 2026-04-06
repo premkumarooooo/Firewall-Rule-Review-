@@ -1,0 +1,1 @@
+pip install openpyxl reportlab jinja2 colorama
